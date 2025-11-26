@@ -1,0 +1,26 @@
+[
+  {
+    "code": "IS 456:2000",
+    "clause": "23.2.1",
+    "title": "Basic ratios for span/depth",
+    "text": "For beams and slabs, basic span to effective depth ratios apply; typical starting value near 26 for beams subject to modification factors.",
+    "page": 123,
+    "citation": "IS456:2000 Cl.23.2.1 p.123"
+  },
+  {
+    "code": "IS 456:2000",
+    "clause": "23.2.1a",
+    "title": "Modification factors for tension reinforcement",
+    "text": "Modification factors adjust the basic span/depth ratio depending on tension steel percentage and stress.",
+    "page": 124,
+    "citation": "IS456:2000 Cl.23.2.1a p.124"
+  },
+  {
+    "code": "IS 875 (Part 2):1987",
+    "clause": "Table 1",
+    "title": "Imposed loads by occupancy",
+    "text": "Typical live loads for floors by occupancy category; use to assign storey-wise load assumptions.",
+    "page": 12,
+    "citation": "IS875-2:1987 Table 1 p.12"
+  }
+]

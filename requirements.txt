@@ -1,0 +1,12 @@
+# Python 3.11.7
+numpy==1.26.4
+pandas==2.2.3
+streamlit==1.40.2
+pydantic==2.9.2
+ifcopenshell==0.8.3.post1
+python-dotenv==1.0.1
+
+# LLM via LangChain (no direct OpenAI SDK)
+langchain==0.3.7
+langchain-openai==0.2.8
+
